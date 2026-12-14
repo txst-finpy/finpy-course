@@ -1,0 +1,15 @@
+{
+  "name": "finpy-course",
+  "description": "Course plugins for QFE 5392D Financial Derivatives with Python (Texas State University)",
+  "owner": {
+    "name": "Ivilina Popova",
+    "email": "ip12@txstate.edu"
+  },
+  "plugins": [
+    {
+      "name": "finpy-tutor",
+      "source": "./plugins/finpy-tutor",
+      "description": "FINPY course tutor: Socratic tutoring by assignment mode, hint ladder, practice problems, oral-check practice and benchmark checks grounded in Hull"
+    }
+  ]
+}

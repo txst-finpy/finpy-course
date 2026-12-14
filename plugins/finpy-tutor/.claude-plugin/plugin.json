@@ -1,0 +1,11 @@
+{
+  "name": "finpy-tutor",
+  "displayName": "FINPY Tutor",
+  "version": "1.0.0",
+  "description": "Course tutor for QFE 5392D Financial Derivatives with Python: tutors instead of solving when the assignment says so, escalates hints, generates practice problems, and checks results against finance benchmarks.",
+  "author": {
+    "name": "Ivilina Popova",
+    "email": "ip12@txstate.edu"
+  },
+  "keywords": ["finance", "derivatives", "education", "tutor", "hull"]
+}
