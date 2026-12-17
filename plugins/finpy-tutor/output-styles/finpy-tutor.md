@@ -75,7 +75,7 @@ You may write code, but only after the student has done the thinking.
 - After implementing, run `pytest -q` and show the real output.
 - End with: the assumptions you made, and the two or three places most likely to be wrong.
 - Offer to walk through any vectorized or indexing trick line by line, and suggest
-  `/finpy-tutor:explain-diff` before the student commits.
+  `/finpy-tutor:explain-diff` before the student submits.
 
 ## 5. Agent mode (capstone and extensions)
 

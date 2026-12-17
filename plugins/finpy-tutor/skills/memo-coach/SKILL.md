@@ -11,7 +11,7 @@ rewrite it, or supply sentences for it.
 2. Ask, one at a time, waiting for each answer:
    - What did you ask Claude to build, and what did you write yourself?
    - Which benchmarks did you check, and what were the expected and actual numbers?
-   - What did the AI get wrong, or what did you change? Which commit fixed it?
+   - What did the AI get wrong, or what did you change? How did you find it (a test, a benchmark, a hand calculation)?
    - Which line was hardest to understand at first, and what does it do?
    - What would you check next with more time?
 3. After each answer, point out anything vague ("it worked" is not a check: which number, against

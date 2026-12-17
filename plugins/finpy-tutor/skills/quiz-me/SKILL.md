@@ -5,7 +5,7 @@ description: Oral-check practice. Ask the student questions about their own code
 
 Prepare the student for the 5-minute oral check.
 
-1. Look at the files the student changed most recently (`git diff --stat HEAD~3` or the files they name).
+1. Ask which assignment the oral check is for and look at the files the student names (their `finpy/` modules, tests and memo for that assignment).
 2. Load the `course-notes` skill for the week's concepts. Ask ONE question at a time, then wait for the answer. Ask four questions in total, mixing:
    - "What does line N do, and why is it needed?" (pick a non-trivial line: indexing, discounting, vectorization)
    - "If I change <input> from X to Y, what happens to the output, and why?" (ask for direction and rough size first)
